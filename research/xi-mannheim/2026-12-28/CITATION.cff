@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If using this research note, please cite the versioned public repository path and acknowledge the disclosed GPT-6 mathematical contribution. No DOI is assigned."
+title: "Ξ × Mannheim: Weyl-Invariant Scalar Realization and Its Gravitational Obstruction"
+version: "0.2"
+date-released: "2026-12-28"
+authors:
+  - family-names: "Johnson"
+    given-names: "Hunter"
+abstract: >-
+  Public, unrefereed research note by Hunter Johnson with disclosed GPT-6
+  derivation and symbolic checking. A candidate positive-scalar Xi subsector
+  coupled to Weyl-squared gravity and a conformal compensator is classically
+  Weyl invariant, but gauge fixing introduces an Einstein tensor, and
+  therefore does not reproduce pure Mannheim conformal-gravity dynamics.
+url: "https://github.com/rookslackie/xi-build-book/tree/main/research/xi-mannheim/2026-12-28"
+repository-code: "https://github.com/rookslackie/xi-build-book"
+keywords:
+  - conformal gravity
+  - Weyl invariance
+  - Observer Recursion Theory
+  - scalar field
+  - dilaton
+  - symbolic verification
